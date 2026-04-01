@@ -96,5 +96,5 @@ MIT License — do whatever you want, but don’t claim you made it 😉
 
 ## 💬 Credits
 
-Made with ❤️ by [@tandukuda](https://github.com/tandukuda)  
+Made with ❤️ by [@AnMoreNight](https://github.com/AnMoreNight/genDQRcode)  
 Inspired by the frustration with "paywalled QR code features."
